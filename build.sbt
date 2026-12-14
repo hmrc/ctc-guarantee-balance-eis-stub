@@ -1,4 +1,5 @@
 import scoverage.ScoverageKeys
+
 import play.sbt.routes.RoutesKeys
 
 ThisBuild / majorVersion := 0
@@ -32,7 +33,7 @@ lazy val it = project
 // Settings for the whole build
 lazy val buildSettings = Def.settings(
   scalafmtOnCompile := true,
-  useSuperShell := false
+  useSuperShell     := false
 )
 
 // Scalac options
@@ -52,10 +53,10 @@ lazy val scalacSettings = Def.settings(
 )
 
 lazy val scoverageSettings = Def.settings(
-  Test / parallelExecution := false,
+  Test / parallelExecution               := false,
   ScoverageKeys.coverageMinimumStmtTotal := 90,
-  ScoverageKeys.coverageFailOnMinimum := true,
-  ScoverageKeys.coverageHighlighting := true,
+  ScoverageKeys.coverageFailOnMinimum    := true,
+  ScoverageKeys.coverageHighlighting     := true,
   ScoverageKeys.coverageExcludedPackages := Seq(
     "<empty>",
     "Reverse.*",
